@@ -6,18 +6,19 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **1** | 0 | 1 | 0 | `2027-01-01` |
+| **2** | 0 | 2 | 0 | `2027-01-01` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (1)
+### DSA (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [226. Distinct Numbers in Each Subarray
 POTD](./DSA/Arrays/distinct-numbers-in-each-subarray) | [PY](./DSA/Arrays/distinct-numbers-in-each-subarray/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0002 | [1. Two Sum](./DSA/Arrays/two-sum) | [PY](./DSA/Arrays/two-sum/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
 
 ---
 
