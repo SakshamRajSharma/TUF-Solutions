@@ -6,24 +6,26 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **7** | 0 | 7 | 0 | `2027-01-02` |
+| **8** | 0 | 8 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (7)
+### DSA (8)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [226. Distinct Numbers in Each Subarray
+| 0001 | [342. Count number of Nice subarrays
+POTD](./DSA/Arrays/count-number-of-nice-subarrays) | [PY](./DSA/Arrays/count-number-of-nice-subarrays/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
+| 0002 | [226. Distinct Numbers in Each Subarray
 POTD](./DSA/Arrays/distinct-numbers-in-each-subarray) | [PY](./DSA/Arrays/distinct-numbers-in-each-subarray/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
-| 0002 | [4. Level Order Traversal](./DSA/Trees/level-order-traversal) | [PY](./DSA/Trees/level-order-traversal/solution.py) | ⚪ Unspecified | `Trees` | `2027-01-01` |
-| 0003 | [5. Number of islands](./DSA/General/number-of-islands) | [PY](./DSA/General/number-of-islands/solution.py) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0004 | [3. Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [PY](./DSA/Linked-List/reverse-a-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2027-01-01` |
-| 0005 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [PY](./DSA/Arrays/search-x-in-sorted-array/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
-| 0006 | [6. Subsets I](./DSA/Recursion/subsets-i) | [PY](./DSA/Recursion/subsets-i/solution.py) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
-| 0007 | [1. Two Sum](./DSA/Arrays/two-sum) | [PY](./DSA/Arrays/two-sum/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0003 | [4. Level Order Traversal](./DSA/Trees/level-order-traversal) | [PY](./DSA/Trees/level-order-traversal/solution.py) | ⚪ Unspecified | `Trees` | `2027-01-01` |
+| 0004 | [5. Number of islands](./DSA/General/number-of-islands) | [PY](./DSA/General/number-of-islands/solution.py) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0005 | [3. Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [PY](./DSA/Linked-List/reverse-a-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2027-01-01` |
+| 0006 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [PY](./DSA/Arrays/search-x-in-sorted-array/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0007 | [6. Subsets I](./DSA/Recursion/subsets-i) | [PY](./DSA/Recursion/subsets-i/solution.py) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
+| 0008 | [1. Two Sum](./DSA/Arrays/two-sum) | [PY](./DSA/Arrays/two-sum/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
 
 ---
 
