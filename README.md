@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **11** | 0 | 11 | 0 | `2027-01-02` |
+| **12** | 0 | 12 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (11)
+### DSA (12)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -23,12 +23,13 @@ POTD](./DSA/Arrays/count-number-of-nice-subarrays) | [PY](./DSA/Arrays/count-num
 POTD](./DSA/Arrays/distinct-numbers-in-each-subarray) | [PY](./DSA/Arrays/distinct-numbers-in-each-subarray/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
 | 0004 | [9. K-th Largest element in an array](./DSA/Arrays/k-th-largest-element-in-an-array) | [PY](./DSA/Arrays/k-th-largest-element-in-an-array/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
 | 0005 | [4. Level Order Traversal](./DSA/Trees/level-order-traversal) | [PY](./DSA/Trees/level-order-traversal/solution.py) | ⚪ Unspecified | `Trees` | `2027-01-01` |
-| 0006 | [5. Number of islands](./DSA/General/number-of-islands) | [PY](./DSA/General/number-of-islands/solution.py) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0007 | [3. Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [PY](./DSA/Linked-List/reverse-a-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2027-01-01` |
-| 0008 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [PY](./DSA/Arrays/search-x-in-sorted-array/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
-| 0009 | [6. Subsets I](./DSA/Recursion/subsets-i) | [PY](./DSA/Recursion/subsets-i/solution.py) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
-| 0010 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [PY](./DSA/General/trapping-rainwater/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
-| 0011 | [1. Two Sum](./DSA/Arrays/two-sum) | [PY](./DSA/Arrays/two-sum/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0006 | [10. Merge Intervals](./DSA/General/merge-intervals) | [PY](./DSA/General/merge-intervals/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0007 | [5. Number of islands](./DSA/General/number-of-islands) | [PY](./DSA/General/number-of-islands/solution.py) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0008 | [3. Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [PY](./DSA/Linked-List/reverse-a-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2027-01-01` |
+| 0009 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [PY](./DSA/Arrays/search-x-in-sorted-array/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0010 | [6. Subsets I](./DSA/Recursion/subsets-i) | [PY](./DSA/Recursion/subsets-i/solution.py) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
+| 0011 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [PY](./DSA/General/trapping-rainwater/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0012 | [1. Two Sum](./DSA/Arrays/two-sum) | [PY](./DSA/Arrays/two-sum/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
 
 ---
 
