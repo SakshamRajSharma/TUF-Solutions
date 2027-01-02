@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **12** | 0 | 12 | 0 | `2027-01-02` |
+| **13** | 0 | 13 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (12)
+### DSA (13)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -29,7 +29,8 @@ POTD](./DSA/Arrays/distinct-numbers-in-each-subarray) | [PY](./DSA/Arrays/distin
 | 0009 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [PY](./DSA/Arrays/search-x-in-sorted-array/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
 | 0010 | [6. Subsets I](./DSA/Recursion/subsets-i) | [PY](./DSA/Recursion/subsets-i/solution.py) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
 | 0011 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [PY](./DSA/General/trapping-rainwater/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
-| 0012 | [1. Two Sum](./DSA/Arrays/two-sum) | [PY](./DSA/Arrays/two-sum/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0012 | [11. Trie Implementation and Operations](./DSA/General/trie-implementation-and-operations) | [PY](./DSA/General/trie-implementation-and-operations/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0013 | [1. Two Sum](./DSA/Arrays/two-sum) | [PY](./DSA/Arrays/two-sum/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
 
 ---
 
