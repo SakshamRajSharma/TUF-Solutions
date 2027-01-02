@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **14** | 0 | 14 | 0 | `2027-01-02` |
+| **15** | 0 | 15 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (14)
+### DSA (15)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -27,11 +27,12 @@ POTD](./DSA/Arrays/distinct-numbers-in-each-subarray) | [PY](./DSA/Arrays/distin
 | 0007 | [10. Merge Intervals](./DSA/General/merge-intervals) | [PY](./DSA/General/merge-intervals/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
 | 0008 | [5. Number of islands](./DSA/General/number-of-islands) | [PY](./DSA/General/number-of-islands/solution.py) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0009 | [3. Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [PY](./DSA/Linked-List/reverse-a-ll/solution.py) | ⚪ Unspecified | `Linked-List` | `2027-01-01` |
-| 0010 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [PY](./DSA/Arrays/search-x-in-sorted-array/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
-| 0011 | [6. Subsets I](./DSA/Recursion/subsets-i) | [PY](./DSA/Recursion/subsets-i/solution.py) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
-| 0012 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [PY](./DSA/General/trapping-rainwater/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
-| 0013 | [11. Trie Implementation and Operations](./DSA/General/trie-implementation-and-operations) | [PY](./DSA/General/trie-implementation-and-operations/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
-| 0014 | [1. Two Sum](./DSA/Arrays/two-sum) | [PY](./DSA/Arrays/two-sum/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0010 | [13. Search in BST](./DSA/Trees/search-in-bst) | [PY](./DSA/Trees/search-in-bst/solution.py) | ⚪ Unspecified | `Trees` | `2027-01-02` |
+| 0011 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [PY](./DSA/Arrays/search-x-in-sorted-array/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0012 | [6. Subsets I](./DSA/Recursion/subsets-i) | [PY](./DSA/Recursion/subsets-i/solution.py) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
+| 0013 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [PY](./DSA/General/trapping-rainwater/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0014 | [11. Trie Implementation and Operations](./DSA/General/trie-implementation-and-operations) | [PY](./DSA/General/trie-implementation-and-operations/solution.py) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0015 | [1. Two Sum](./DSA/Arrays/two-sum) | [PY](./DSA/Arrays/two-sum/solution.py) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
 
 ---
 
